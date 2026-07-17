@@ -1,0 +1,125 @@
+{
+  "displayName": "SH Costume",
+  "scale": 0.76,
+  "parts": {
+    "body": {
+      "x": 0,
+      "y": 0,
+      "w": 252,
+      "h": 245,
+      "angle": 0
+    },
+    "head": {
+      "x": 0,
+      "y": -214,
+      "w": 300,
+      "h": 238,
+      "angle": 0
+    },
+    "leftArm": {
+      "x": -161,
+      "y": -6,
+      "w": 106,
+      "h": 230,
+      "angle": 0.1
+    },
+    "rightArm": {
+      "x": 161,
+      "y": -6,
+      "w": 106,
+      "h": 230,
+      "angle": -0.1
+    },
+    "leftLeg": {
+      "x": -61,
+      "y": 225,
+      "w": 112,
+      "h": 252,
+      "angle": 0.02
+    },
+    "rightLeg": {
+      "x": 61,
+      "y": 225,
+      "w": 112,
+      "h": 252,
+      "angle": -0.02
+    }
+  },
+  "joints": {
+    "neck": {
+      "a": "body",
+      "b": "head",
+      "aPoint": {
+        "x": 0,
+        "y": -108
+      },
+      "bPoint": {
+        "x": 0,
+        "y": 107
+      },
+      "rest": 0,
+      "limit": 0.62,
+      "spring": 0.032
+    },
+    "leftShoulder": {
+      "a": "body",
+      "b": "leftArm",
+      "aPoint": {
+        "x": -111,
+        "y": -60
+      },
+      "bPoint": {
+        "x": 38,
+        "y": -100
+      },
+      "rest": 0.1,
+      "limit": 2.2,
+      "spring": 0.016
+    },
+    "rightShoulder": {
+      "a": "body",
+      "b": "rightArm",
+      "aPoint": {
+        "x": 111,
+        "y": -60
+      },
+      "bPoint": {
+        "x": -38,
+        "y": -100
+      },
+      "rest": -0.1,
+      "limit": 2.2,
+      "spring": 0.016
+    },
+    "leftHip": {
+      "a": "body",
+      "b": "leftLeg",
+      "aPoint": {
+        "x": -61,
+        "y": 107
+      },
+      "bPoint": {
+        "x": 0,
+        "y": -111
+      },
+      "rest": 0.02,
+      "limit": 1.25,
+      "spring": 0.024
+    },
+    "rightHip": {
+      "a": "body",
+      "b": "rightLeg",
+      "aPoint": {
+        "x": 61,
+        "y": 107
+      },
+      "bPoint": {
+        "x": 0,
+        "y": -111
+      },
+      "rest": -0.02,
+      "limit": 1.25,
+      "spring": 0.024
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "displayName": "Black Hoodie",
+  "scale": 0.88,
+  "parts": {
+    "body": {
+      "x": 0,
+      "y": 0,
+      "w": 194,
+      "h": 160,
+      "angle": 0
+    },
+    "head": {
+      "x": 0,
+      "y": -142,
+      "w": 206,
+      "h": 196,
+      "angle": 0
+    },
+    "leftArm": {
+      "x": -112,
+      "y": 0,
+      "w": 82,
+      "h": 176,
+      "angle": 0.12
+    },
+    "rightArm": {
+      "x": 112,
+      "y": 0,
+      "w": 82,
+      "h": 176,
+      "angle": -0.12
+    },
+    "leftLeg": {
+      "x": -43,
+      "y": 142,
+      "w": 80,
+      "h": 178,
+      "angle": 0.02
+    },
+    "rightLeg": {
+      "x": 43,
+      "y": 142,
+      "w": 80,
+      "h": 178,
+      "angle": -0.02
+    }
+  },
+  "joints": {
+    "neck": {
+      "a": "body",
+      "b": "head",
+      "aPoint": {
+        "x": 0,
+        "y": -72
+      },
+      "bPoint": {
+        "x": 0,
+        "y": 88
+      },
+      "rest": 0,
+      "limit": 0.62,
+      "spring": 0.032
+    },
+    "leftShoulder": {
+      "a": "body",
+      "b": "leftArm",
+      "aPoint": {
+        "x": -82,
+        "y": -43
+      },
+      "bPoint": {
+        "x": 31,
+        "y": -73
+      },
+      "rest": 0.12,
+      "limit": 2.2,
+      "spring": 0.016
+    },
+    "rightShoulder": {
+      "a": "body",
+      "b": "rightArm",
+      "aPoint": {
+        "x": 82,
+        "y": -43
+      },
+      "bPoint": {
+        "x": -31,
+        "y": -73
+      },
+      "rest": -0.12,
+      "limit": 2.2,
+      "spring": 0.016
+    },
+    "leftHip": {
+      "a": "body",
+      "b": "leftLeg",
+      "aPoint": {
+        "x": -40,
+        "y": 69
+      },
+      "bPoint": {
+        "x": 0,
+        "y": -76
+      },
+      "rest": 0.02,
+      "limit": 1.25,
+      "spring": 0.024
+    },
+    "rightHip": {
+      "a": "body",
+      "b": "rightLeg",
+      "aPoint": {
+        "x": 40,
+        "y": 69
+      },
+      "bPoint": {
+        "x": 0,
+        "y": -76
+      },
+      "rest": -0.02,
+      "limit": 1.25,
+      "spring": 0.024
+    }
+  }
+}
